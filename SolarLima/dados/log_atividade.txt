@@ -1,0 +1,48 @@
+2026-06-18T22:41:43.854285 | Login efetuado (admin): Giorgi Mustoe
+2026-06-18T22:42:14.585800 | Trabalhador inserido: Rúben Matos
+2026-06-18T22:48:53.266936 | Login efetuado (admin): Rúben Matos
+2026-06-19T00:46:20.823489 | Login efetuado (admin): Rúben Matos
+2026-06-19T00:46:43.191846 | Produto inserido: dildo
+2026-06-19T00:47:38.932559 | Cliente registado: Gonçalo
+2026-06-19T01:03:51.422052 | Login efetuado (admin): Rúben Matos
+2026-06-19T01:04:59.722593 | Produto inserido: dildo2
+2026-06-19T01:05:02.554345 | Produto eliminado, id=70
+2026-06-19T01:05:08.812658 | Produto atualizado: dildo123
+2026-06-19T01:05:22.187971 | Venda registada: 2x dildo123
+2026-06-19T01:06:46.496669 | Cliente registado: Ruben
+2026-06-19T01:06:54.047553 | Cliente atualizado: Andre
+2026-06-19T01:06:56.796913 | Cliente eliminado, id=69
+2026-06-19T01:07:20.917182 | Estado do pedido 9 alterado para Concluído
+2026-06-19T01:07:29.244900 | Estado do pedido 1 alterado para Pendente
+2026-06-19T01:08:04.624850 | Simulação criada, id=69
+2026-06-19T01:08:34.378896 | Simulação eliminada, id=69
+2026-06-19T01:09:06.036836 | Trabalhador inserido: Gonçalo Rodrigues
+2026-06-19T01:09:13.499842 | Trabalhador atualizado: Gonçalo 
+2026-06-19T01:09:16.551701 | Trabalhador eliminado, id=69
+2026-06-19T01:09:24.469771 | Relatório de stock guardado (serializado) com 68 produtos
+2026-06-19T01:09:32.998025 | Relatório de stock guardado (serializado) com 68 produtos
+2026-06-19T01:10:05.864737 | Relatório de stock guardado (serializado) com 68 produtos
+2026-06-19T01:10:48.044061 | Login efetuado (cliente): Conrado Challiss
+2026-06-19T01:12:22.461759 | Cliente atualizado: Conrado
+2026-06-19T09:53:14.302978 | Login efetuado (admin): Rúben Matos
+2026-06-19T09:53:17.355441 | Relatório de stock guardado (serializado) com 68 produtos
+2026-06-19T09:53:23.201811 | Relatório de stock guardado (serializado) com 68 produtos
+2026-06-19T09:53:34.472209 | Produto eliminado, id=69
+2026-06-19T09:54:22.799750 | Relatório de stock guardado (serializado) com 67 produtos
+2026-06-19T09:54:23.967088 | Relatório de stock guardado (serializado) com 67 produtos
+2026-06-19T09:54:26.782195 | Relatório de stock guardado (serializado) com 67 produtos
+2026-06-19T09:56:29.059070 | Simulação criada, id=69
+2026-06-19T10:00:38.284737 | Login efetuado (cliente): Jandy Studders
+2026-06-19T10:02:41.587008 | Login efetuado (cliente): Jandy Studders
+2026-06-19T10:07:13.950401 | Login efetuado (cliente): Jandy Studders
+2026-06-19T10:07:56.668671 | Venda registada: 12x Bateria LiFePO4
+2026-06-19T10:08:35.695397 | Venda registada: 1x Bateria LiFePO4
+2026-06-19T10:09:34.273455 | Login efetuado (admin): Rúben Matos
+2026-06-19T10:10:13.149127 | Estado do pedido 12 alterado para Concluído
+2026-06-19T10:25:26.924436 | Relatório de stock guardado (serializado) com 67 produtos
+2026-06-19T10:26:25.534619 | Login efetuado (cliente): Jandy Studders
+2026-06-19T10:30:21.871033 | Venda registada: 1x Regulador de Carga MPPT
+2026-06-19T10:31:16.912365 | Login efetuado (admin): Rúben Matos
+2026-06-19T10:31:36.329579 | Pedido eliminado, id=168
+2026-06-19T10:32:01.065664 | Relatório de stock guardado (serializado) com 67 produtos
+2026-06-19T10:32:03.130258 | Relatório de stock guardado (serializado) com 67 produtos
